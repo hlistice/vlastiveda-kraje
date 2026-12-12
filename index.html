@@ -1,0 +1,131 @@
+<!doctype html><html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kraje České republiky | 4. třída</title>
+<style>
+*{box-sizing:border-box}body{margin:0;text-align:center;color:#143654;background:linear-gradient(#99daf9,#fff6cf 73%);min-height:100svh;font:600 17px/1.45 system-ui;--u:min(13.9vw,11vh,106px);--a:#1466d7;--b:#ce4223}
+header,section,nav{display:flex;align-items:center;justify-content:space-between}header{padding:18px 4%;font-size:15px}nav{gap:9px}button{cursor:pointer;background:#ffffffed;border:none;padding:11px 18px;font:inherit;color:inherit;border-radius:28px;box-shadow:0 3px 0 #17446524}button:hover:enabled,button:focus-visible{background:#ffdf75;transform:translateY(-2px)}h1{font-size:clamp(28px,4.2vw,64px);letter-spacing:-.05em;line-height:1.1;margin:0 0 10px;font-weight:950}main{position:relative;width:min(96%,1020px);margin:2vh auto}section{position:absolute;top:10%;width:100%;pointer-events:none}article{background:white;border-radius:24px;padding:14px;width:clamp(144px,18vw,200px);box-shadow:0 8px 22px #14365429;color:var(--p);border:4px solid white;font-size:21px;font-weight:850}article.active{border-color:currentColor}small{display:block;font-size:13px;color:white;background:var(--p);border-radius:20px;padding:4px;margin-top:8px}article:not(.active) small{background:#edf3f7;color:#52697d}strong{font-size:36px;display:block}
+#board div{display:flex;justify-content:center;height:calc(.88 * var(--u))}#board{padding-bottom:calc(.25 * var(--u));filter:drop-shadow(0 5px 0 #244e6980) drop-shadow(0 9px 10px #112c4830)}
+#board button{width:var(--u);height:calc(1.13 * var(--u));padding:0;clip-path:polygon(50% 2%,97% 26%,97% 74%,50% 98%,3% 74%,3% 26%);background:linear-gradient(white,#e6f4ff);font-size:calc(.34 * var(--u));font-weight:900;border-radius:0}
+#board button:enabled:is(:hover,:focus-visible){background:#ffd65a}#board button:disabled{background:var(--p);color:white;cursor:default}#board button.win{color:#ffeb74}
+dialog{border:none;border-radius:26px;width:min(94%,510px);color:inherit;padding:28px}dialog::backdrop{background:#08294cab;backdrop-filter:blur(5px)}dialog button{display:block;width:100%;margin-top:12px;background:#eaf3ff;border-radius:15px}dialog button:last-child:only-of-type,.go{background:#164f97;color:white}.go:hover:enabled,dialog button:last-child:only-of-type:hover{background:#163856}h2{line-height:1.25}svg{position:fixed;bottom:0;left:0;width:100%;height:100%;z-index:-1}
+@media(max-width:740px){header{font-size:12px;padding:14px 3%}nav button{padding:9px}section{position:static;gap:12px;margin:14px 0}article{width:50%;font-size:16px;padding:6px;border-radius:18px}strong{display:inline;font-size:19px;margin-left:6px}small{margin:4px 0 0}body{font-size:14px}}
+</style>
+<svg viewBox="0 0 1440 860" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<g id="cloud" fill="white" opacity=".72"><circle r="39"/><circle cx="43" cy="10" r="30"/><rect x="-79" y="6" width="180" height="34" rx="17"/></g>
+<g id="tree"><path fill="#14675e" d="M0 0l-25 55h10l-18 33h66L15 55h10Z"/><path fill="#268571" d="M0 0v88h-33l18-33h-10Z"/></g>
+<g id="tower"><path fill="#fed695" d="M-17 0h34v91h-34z"/><path fill="#254863" d="M-22 0L-8-27 0-82 8-27 22 0M-9 12h6v27h-6m12 0V12h6v27"/></g>
+<pattern id="brick" width="25" height="23" patternUnits="userSpaceOnUse"><rect width="25" height="23" fill="#bc563b"/><rect width="19" height="14" x="3" y="5" fill="#315672"/></pattern>
+</defs>
+<circle cx="1240" cy="188" r="69" fill="#ffe58c"/><use href="#cloud" x="1302" y="218"/><use href="#cloud" x="96" y="173"/><use href="#cloud" x="406" y="258"/>
+<path fill="#86bfbb" d="M0 477Q180 367 388 526T800 492T1440 425V860H0"/>
+<path fill="#559e91" d="M0 525Q240 462 511 613T1090 563T1440 530V860H0"/>
+<g transform="translate(88 451)"><path fill="#fbe8bb" d="M-88 38H196V122H-88"/><path fill="#cc563a" d="M-88 38l22-27h238l24 27"/><use href="#tower"/><use href="#tower" x="44"/><use href="#tower" x="108" y="-25"/><path fill="#32556b" d="M-30 76h190v13H-30"/></g>
+<path fill="url(#brick)" d="M1175 477h110v141h-110zm-83 60h93v81h-93"/>
+<g stroke="#324960" stroke-width="9" fill="none"><path d="M1300 600l65-186h34l18 186m-58 0V435l45 48-45 47 50 53m-73-83h70m-60-61h69"/><circle cx="1378" cy="410" r="25"/></g>
+<path fill="#94c85c" d="M0 549Q244 508 530 686T1176 615Q1300 542 1440 566V860H0"/>
+<g transform="translate(1296 643)"><path fill="#fff5db" d="M-115 0h230v60h-230M-54-43H54V42H-54"/><path fill="#854138" d="M-132 0l23-30 57 21v-34Q-10-61 0-100Q10-61 52-43v34l57-21 23 30"/><path fill="#486078" d="M-14 60V17Q0-8 14 17V60M-6-27H6V-6H-6M-84 14h12v21h-12m148 0V14h12v21"/></g>
+<g transform="translate(210 636)"><path fill="#fff4cf" d="M-120 0h220v86h-220M-21-66h42v122h-42"/><path fill="#d95235" d="M-120 0l24-36h70L-16 0M20 0l19-36h41l20 36"/><path fill="#275963" d="M-25-66Q-34-88 0-103Q34-88 25-66M-8-49H8v23H-8"/><circle r="12" fill="#ffc34c"/></g>
+<path fill="#439962" d="M0 682Q310 718 785 772T1440 670V860H0"/>
+<use href="#tree" x="44" y="605"/><use href="#tree" x="322" y="654"/><use href="#tree" x="1140" y="638"/><use href="#tree" x="1410" y="601"/>
+<path fill="#176c59" d="M0 807Q320 708 650 826T1440 746V860H0"/>
+<g transform="translate(112 773)" fill="#6fc946" stroke="#255e45" stroke-width="5"><path d="M-108-27Q-74 5-30-15Q26-42 33-61L42-114Q40-141 71-138L99-126Q115-100 71-99L67-22L43 14V54H19L15 18H-19V54H-45V13Q-89 12-108-27Z"/><circle cx="64" cy="-123" r="3"/></g>
+</svg>
+<header>🇨🇿　Vlastivěda · 4. třída<nav><button onclick="rules()">ⓘ Pravidla</button><button onclick="resetGame()">↻ Nová hra</button></nav></header>
+<h1>Kraje České republiky</h1>
+<div id="hint" aria-live="polite"></div>
+<main><section><article style="--p:var(--a)">● Modří<strong></strong><small></small></article><article style="--p:var(--b)">◆ Červení<strong></strong><small></small></article></section><div id="board"></div></main>
+<dialog id="box"></dialog>
+<script>
+const data=`Hlavní město Praha|Praha|Která řeka protéká pod Karlovým mostem?|Vltava|Labe|Dyje|Kde sídlí prezident České republiky?|Na Pražském hradě|Na Ještědu|Na Karlštejně
+Středočeský kraj|Praha|Který hrad nechal postavit Karel IV. poblíž Berouna?|Karlštejn|Kost|Loket|Co se dříve těžilo v Kutné Hoře?|Stříbro|Sůl|Ropa
+Jihočeský kraj|České Budějovice|Čím je proslulé okolí Třeboně?|Rybníky|Vinicemi|Uhelnými doly|Kterou rybu často chovají v jihočeských rybnících?|Kapra|Žraloka|Tresku
+Plzeňský kraj|Plzeň|Které město je centrem Chodska?|Domažlice|Liberec|Zlín|Co uvidíš v plzeňském DinoParku?|Modely dinosaurů|Ledovce|Mořské útesy
+Karlovarský kraj|Karlovy Vary|Čím jsou známé Karlovy Vary?|Lázněmi|Perníkem|Výrobou bot|Co tryská z karlovarského Vřídla?|Horká minerální voda|Ropa|Mořská voda
+Ústecký kraj|Ústí nad Labem|Co se pěstuje v okolí Žatce na vysokých konstrukcích?|Chmel|Brambory|Mrkev|Co je Pravčická brána v Českém Švýcarsku?|Skalní oblouk|Věž|Most přes Labe
+Liberecký kraj|Liberec|Která hora s vysílačem se tyčí nad Libercem?|Ještěd|Říp|Sněžka|Co vyrábějí skláři v Novém Boru?|Sklo|Papír|Porcelán
+Královéhradecký kraj|Hradec Králové|Jak se jmenuje nejvyšší hora Česka?|Sněžka|Praděd|Ještěd|V jakém pohoří pramení Labe?|V Krkonoších|V Beskydech|Na Šumavě
+Pardubický kraj|Pardubice|Která sladkost proslavila Pardubice?|Perník|Lázeňské oplatky|Štramberské uši|Která zvířata závodí ve Velké pardubické?|Koně|Psi|Velbloudi
+Kraj Vysočina|Jihlava|Co navrhl Jan Blažej Santini na Zelené hoře u Žďáru nad Sázavou?|Poutní kostel|Rozhlednu|Hrad|Jaká plodina je typická pro Vysočinu?|Brambory|Rýže|Banány
+Jihomoravský kraj|Brno|Co se pěstuje na vinicích u Mikulova?|Vinná réva|Chmel|Pšenice|Jak se jmenuje známá propast v Moravském krasu?|Macocha|Pálava|Sázava
+Olomoucký kraj|Olomouc|Co jsou olomoucké tvarůžky?|Sýr|Sušenky|Ovoce|Jak se jmenuje úrodná oblast kolem Olomouce?|Haná|Chodsko|Polabí
+Zlínský kraj|Zlín|Co vyráběla ve Zlíně firma Baťa především?|Boty|Lokomotivy|Sklenice|Kde u Zlína můžeš pozorovat slony a žirafy?|V zoo Lešná|Na hradě Buchlov|V lázních Luhačovice
+Moravskoslezský kraj|Ostrava|Co se těžilo v ostravských dolech?|Černé uhlí|Diamanty|Sůl|Co se vyrábělo ve vysokých pecích v Dolních Vítkovicích?|Železo|Papír|Čokoláda`.split('\n').map(s=>s.split('|'))
+const names=['Modří','Červení'],colors=['var(--a)','var(--b)']
+function mix(a){a=[...a];for(let i=a.length-1;i;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cities=[...new Set(data.map(d=>d[1]))]
+function capital(i){
+let [k,c]=data[i]
+return [i===0?'Jak se jmenuje hlavní město Česka?':i===1?'Ve kterém městě sídlí úřad Středočeského kraje, i když samo tvoří vlastní kraj?':'Které město je krajským městem pro '+k+'?',c,...mix(cities.filter(x=>x!==c)).slice(0,2)]
+}
+function questions(i){return [capital(i),data[i].slice(2,6),data[i].slice(6)]}
+let cells,turn,end,deck
+function start(){
+box.close();turn=0;end=false
+deck=mix(data.flatMap((_,i)=>[capital(i),mix(questions(i).slice(1))[0]]))
+cells=[];board.replaceChildren()
+for(let r=0;r<7;r++){
+let row=document.createElement('div');board.append(row)
+for(let c=0;c<=r;c++){
+let b=document.createElement('button'),n=cells.length
+cells.push({r,c,b,n,p:-1});row.append(b);b.textContent=n+1;b.onclick=()=>ask(n)
+}}
+draw()
+}
+function draw(){
+document.querySelectorAll('article').forEach((a,i)=>{
+let active=!end&&i===turn
+a.classList.toggle('active',active)
+a.querySelector('strong').textContent=cells.filter(x=>x.p===i).length
+a.querySelector('small').textContent=active?'Na tahu':end&&turn===i?'Vítězové':end?'Dohráno':'Čekají'
+})
+hint.textContent=end?'Vyhráli '+names[turn]+'!':names[turn]+', vyberte číslo. Propojte všechny tři strany!'
+}
+function connected(){
+let seen=new Set()
+for(let x of cells){
+if(x.p!==turn||seen.has(x))continue
+let group=[x],mask=0;seen.add(x)
+for(let a of group){
+mask|=(a.c===0?1:0)|(a.r===a.c?2:0)|(a.r===6?4:0)
+for(let b of cells)if(!seen.has(b)&&b.p===turn&&Math.max(Math.abs(a.r-b.r),Math.abs(a.c-b.c),Math.abs(a.r-a.c-b.r+b.c))===1){group.push(b);seen.add(b)}
+}
+if(mask===7)return group
+}}
+function show(title,body,actions){
+box.innerHTML='<h2>'+title+'</h2>'+body
+for(let [label,fn] of actions){
+let b=document.createElement('button');b.textContent=label;b.onclick=fn;box.append(b)
+}
+if(!box.open)box.showModal()
+box.querySelector('button').focus()
+}
+box.oncancel=e=>e.preventDefault()
+function ask(n){
+let [q,right,...wrong]=deck[n],starter=turn
+let pool=mix(data.flatMap((_,i)=>questions(i)).filter(x=>x[0]!==q))
+function stage(k){
+let prompt=q,key=right,opts=mix([right,...wrong]),info=''
+if(k){
+let [question,yes,no,other]=pool.pop(),guess=Math.random()<.5?yes:mix([no,other])[0]
+prompt=question+'<br>Je správná odpověď „'+guess+'“?'
+opts=['Ano','Ne'];key=guess===yes?'Ano':'Ne';info=question+' <b>'+yes+'</b>'
+}
+show(names[turn]+' · Pole '+(n+1), (k?'<b>⚡ Rychlovka '+k+' ze 2</b>':'')+'<p>'+prompt+'</p>',opts.map(o=>[o,()=>{
+if(o===key){
+let x=cells[n];x.p=turn;x.b.disabled=true;x.b.style.setProperty('--p',colors[turn]);x.b.setAttribute('aria-label',(n+1)+' '+names[turn])
+let group=connected()
+if(group){end=true;cells.forEach(x=>{if(x.p<0){x.b.disabled=true;x.b.style.setProperty("--p","#69869b")}});group.forEach(y=>y.b.classList.add('win'));draw();show('🏆 Vyhráli '+names[turn]+'!','Propojili jste všechny tři strany.',[['Ukázat výhru',()=>box.close()],['Nová hra',start]]);return}
+let winner=names[turn];turn=1-starter;draw()
+show('Správně!','Pole získávají '+winner+'.<p>'+info+'</p>',[['Pokračovat',()=>box.close()]])
+}else{
+turn=1-turn;draw()
+if(k===2)deck[n]=pool.pop()
+show('Tentokrát to nevyšlo',info||q+' <b>'+right+'</b>',[[k===2?'Pole zůstává volné':names[turn]+' · Rychlovka '+(k+1),()=>k===2?box.close():stage(k+1)]])
+}
+}]))
+}
+stage(0)
+}
+function rules(){show('Jak hrát','<p>Hrajte ve dvou nebo ve dvou týmech u jedné obrazovky. Vyberte číslo a jednu ze tří odpovědí.</p><p>Za správnou odpověď získáte pole. Po chybě zkusí soupeř rychlovku ano/ne. Když se splete, máte ještě druhou rychlovku. Po třetí chybě dostane pole novou otázku.</p><p>Ve výběru čísel se střídáte. Vyhraje tým, který sousedními poli své barvy spojí všechny tři strany. Roh patří ke dvěma stranám.</p>',[['Rozumím',()=>box.close()]])}
+function resetGame(){if(end)return start();show('Začít novou hru?','Dosavadní výsledky se smažou.',[['Pokračovat ve hře',()=>box.close()],['Začít znovu',start]])}
+start()
+</script></html>
